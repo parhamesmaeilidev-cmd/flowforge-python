@@ -1,0 +1,8 @@
+[
+ {"order":"0001","item":"Desk lamp","quantity":4,"price":45},
+ {"order":"0002","item":"Cable kit","quantity":8,"price":9.5},
+ {"order":"0003","item":"Monitor arm","quantity":3,"price":89},
+ {"order":"0004","item":"Notebook","quantity":10,"price":5.25},
+ {"order":"0005","item":"Dock","quantity":2,"price":75},
+ {"order":"0006","item":"Desk mat","quantity":2,"price":29}
+]
