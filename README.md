@@ -7,9 +7,15 @@
 ![Architecture](https://img.shields.io/badge/Architecture-Graph_Based-8B5CF6)
 ![Status](https://img.shields.io/badge/Project-Portfolio_Sample-14B8A6)
 
+[**Try the interactive demo**](https://parhamesmaeilidev-cmd.github.io/flowforge/#demo) · [Browser demo source](https://github.com/parhamesmaeilidev-cmd/flowforge) · [Test runs](https://github.com/parhamesmaeilidev-cmd/flowforge-python/actions)
+
 A sales team wants to review orders worth **$150 or more**. What happens to an order worth exactly $150? What if someone swaps the two output wires in the visual editor?
 
 This runnable example shows how FlowForge answers both questions. It uses the graph planner extracted from the desktop project, a small order-processing executor and six fictional orders. **Python 3.12 · standard library only · 10 tests.**
+
+## Compare the browser and Python results
+
+In the browser demo, select **Order totals**, then **Reset** and **Run flow**. Compare the two output totals with the terminal output below. The browser uses JavaScript and runs independently of this Python sample. Its discount and shipping templates are outside the scope of this repository.
 
 ## Run locally
 
