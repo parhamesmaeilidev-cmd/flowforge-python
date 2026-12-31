@@ -1,5 +1,12 @@
 # FlowForge | Python workflow engine sample
 
+[![Python Tests](https://github.com/parhamesmaeilidev-cmd/flowforge-python/actions/workflows/tests.yml/badge.svg)](https://github.com/parhamesmaeilidev-cmd/flowforge-python/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-3776AB?logo=python&logoColor=white)
+![Tests](https://img.shields.io/badge/Automated_Tests-10-22C55E)
+![Dependencies](https://img.shields.io/badge/Dependencies-Standard_Library-0EA5E9)
+![Architecture](https://img.shields.io/badge/Architecture-Graph_Based-8B5CF6)
+![Status](https://img.shields.io/badge/Project-Portfolio_Sample-14B8A6)
+
 A sales team wants to review orders worth **$150 or more**. What happens to an order worth exactly $150? What if someone swaps the two output wires in the visual editor?
 
 This runnable example shows how FlowForge answers both questions. It uses the graph planner extracted from the desktop project, a small order-processing executor and six fictional orders. **Python 3.12 · standard library only · 10 tests.**
